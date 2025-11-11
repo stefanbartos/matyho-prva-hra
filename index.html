@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="/vite.svg" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0" />
+		<title>matyho-prva-hra</title>
+	</head>
+
+	<body class="h-full bg-gray-700 text-gray-200">
+		<div
+			id="app"
+			class="h-full min-h-screen flex flex-col">
+			<header class="py-4 text-center">
+				<h1 class="text-5xl">Matyho prva hra</h1>
+			</header>
+			<main class="flex flex-col items-center justify-center flex-1 w-full">
+				<div
+					class="relative w-full max-w-5xl aspect-video bg-slate-800 border-6 border-yellow-400 rounded-xl shadow-lg overflow-hidden">
+					<canvas
+						id="app-canvas"
+						class="absolute top-0 left-0 w-full h-full"></canvas>
+				</div>
+			</main>
+		</div>
+		<script
+			type="module"
+			src="/src/main.ts"></script>
+	</body>
+</html>
